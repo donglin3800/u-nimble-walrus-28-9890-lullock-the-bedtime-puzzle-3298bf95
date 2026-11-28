@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="sky" aria-label="Lullock puzzle dial"></canvas>
+
+    <header class="words">
+      <h1>Lullock</h1>
+      <p class="tagline">a bedtime puzzle that dims you to sleep</p>
+    </header>
+
+    <p id="hint" class="words hint">Drag a ring, slowly. Bring its moon to the top.</p>
+
+    <div id="moons" class="words" aria-hidden="true">
+      <span class="moon-dot" data-ring="0"></span>
+      <span class="moon-dot" data-ring="1"></span>
+      <span class="moon-dot" data-ring="2"></span>
+    </div>
+
+    <div id="breath" class="words breath hidden" aria-live="polite">
+      <p id="breath-word">breathe in</p>
+      <p id="breath-count">one</p>
+    </div>
+
+    <p id="goodnight" class="words goodnight hidden">Sleep well.</p>
+
+    <div class="controls words">
+      <button id="sound-btn" type="button" aria-pressed="false">sound off</button>
+      <button id="again-btn" type="button" class="hidden">begin again</button>
+    </div>
+
+    <p class="words foot">No score. No timer. Nothing to lose.</p>
+  </main>
+  <script type="module" src="./src/boot.js"></script>
+</body>
+</html>
